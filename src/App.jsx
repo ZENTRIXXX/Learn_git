@@ -5,6 +5,7 @@ import Work from './pages/work/Work'
 import About from './pages/About/About'
 import SelectedWork from './pages/select/SelectedWork'
 import Beyond from './pages/beyond/Beyond'
+import Footer from './components/Footer'
 
 const App = () => {
   return (
@@ -14,7 +15,8 @@ const App = () => {
       <Work />
       <About />
       <SelectedWork />
-      <Beyond/>
+      <Beyond />
+      <Footer/>
     </div>
   )
 }

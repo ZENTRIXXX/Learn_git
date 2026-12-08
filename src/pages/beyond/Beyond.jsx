@@ -127,14 +127,14 @@ const Beyond = () => {
 
                             <div>
                                 <span>EMAIL</span>
-                                <a href="mailto:hello@example.com">
+                                <a href="azizbee353@gmail.com">
                                     hello@example.com ↗
                                 </a>
                             </div>
 
                             <div>
                                 <span>TELEGRAM</span>
-                                <a href="https://t.me/yourusername">
+                                <a href="https://t.me/Zentrixxx_m">
                                     @yourusername ↗
                                 </a>
                             </div>
@@ -143,7 +143,7 @@ const Beyond = () => {
                                 <span>ELSEWHERE</span>
 
                                 <div className="build-socials">
-                                    <a href="#">GitHub ↗</a>
+                                    <a href="https://github.com/ZENTRIXXX/Learn_git/pull/3">GitHub ↗</a>
                                     <a href="#">LinkedIn ↗</a>
                                 </div>
                             </div>
