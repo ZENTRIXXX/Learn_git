@@ -21,7 +21,7 @@ const Header = () => {
                         <li><a href="#projects">Projects</a></li>
                         <li><a href="#contact">Contact</a></li>
 
-                        <button>Download CV </button>
+                        <button>Download CV  ↗</button>
                     </ul>
                 </nav>
             </header>

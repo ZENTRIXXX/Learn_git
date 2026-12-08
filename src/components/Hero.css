@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Space+Grotesk:wght@300..700&display=swap');
+
+
+.container2{
+    background-color:#0D0D0D;
+    min-width: 1440px;
+    min-height: 650px;
+}
+
+
+main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 77px;
+    /* padding-bottom:55px; */
+}
+
+.right p{
+    color:#B2B2B2;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 150%;
+    padding: 7px;
+}
+
+.right h1{
+    color:#F5F5F5;
+    font-weight: 500;
+    font-size: 75px;
+    line-height: 105%;
+    padding: 14px 7px;
+    font-family: 'Space Grotesk';
+}
+
+.right h1 >span{
+    color:#FF6B35;
+    font-weight: 500;
+    font-size: 75px;
+    line-height: 105%;
+    font-family: 'Space Grotesk';
+}
+
+.right .about{
+    color:#999999;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    padding: 16px 0px;
+
+}
+
+.right .buttons{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 7px 0px;
+}
+.right .buttons button:first-child{
+    font-weight: 500;
+    background-color:#FF6B35;
+    border: 1px solid #FF6B35;
+    padding: 15px 23px;
+    color:black;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.right .buttons button:last-child{
+    font-weight: 500;
+    background-color:#151515;
+    border: 1px solid #383838;
+    padding: 15px 23px;
+    color:white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.links{
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 16px 0px;
+
+}
+
+.links a{
+    color:#999999;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    text-decoration: none;
+}
+
+.foot{
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+    padding:0px 32px 32px 32px;
+}
