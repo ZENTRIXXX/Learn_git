@@ -1,0 +1,188 @@
+#about {
+    min-width: 1440px;
+    min-height: 722px;
+    background: #0d0d0d;
+    color: #f1f1f1;
+    padding: 90px 88px 50px;
+    box-sizing: border-box;
+}
+
+.about-container {
+    width: 100%;
+}
+
+/* ABOUT ME */
+
+.me {
+    width: 100%;
+    height: 205px;
+    display: grid;
+    grid-template-columns: 28% 72%;
+    border: 1px solid #333;
+}
+
+.photo {
+    padding: 18px;
+    border-right: 1px solid #333;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.photo>p {
+    color: #777;
+    font-size: 9px;
+    margin: 0;
+}
+
+.photo h1 {
+    font-size: 56px;
+    color: #303030;
+    text-align: center;
+    margin: 0;
+}
+
+.photo-bottom span {
+    font-size: 12px;
+}
+
+.photo-bottom p {
+    color: #777;
+    font-size: 9px;
+    margin: 5px 0 0;
+}
+
+/* DESCRIPTION */
+
+.description {
+    padding: 12px 40px;
+}
+
+.description>span {
+    color: #ff6633;
+    font-size: 9px;
+}
+
+.description h2 {
+    font-size: 26px;
+    font-weight: 500;
+    margin: 10px 0;
+}
+
+.description>p {
+    color: #858585;
+    font-size: 11px;
+    line-height: 1.7;
+    margin: 0;
+    max-width: 800px;
+}
+
+.style {
+    display: flex;
+    gap: 18px;
+}
+
+.style p {
+    font-size: 9px;
+    color: #ccc;
+    margin-top: 12px;
+}
+
+/* STATISTICS */
+
+.work_time {
+    width: 100%;
+    height: 66px;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border: 1px solid #333;
+}
+
+.stat {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 0 15px;
+}
+
+.stat h2 {
+    font-size: 32px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.stat p {
+    font-size: 10px;
+    color: #888;
+}
+
+/* PROFESSIONAL JOURNEY */
+
+.journey {
+    margin-top: 95px;
+}
+
+.journey-head {
+    margin-bottom: 35px;
+}
+
+.journey-head span {
+    color: #ff6633;
+    font-size: 9px;
+}
+
+.journey-head h2 {
+    font-size: 27px;
+    font-weight: 500;
+    margin: 12px 0 0;
+}
+
+.journey-content {
+    display: grid;
+    grid-template-columns: 23% 77%;
+}
+
+.journey-date p {
+    font-size: 11px;
+    margin: 3px 0 10px;
+}
+
+.journey-date span {
+    color: #888;
+    font-size: 10px;
+}
+
+.journey-info {
+    border-left: 2px solid #ff6633;
+    padding-left: 25px;
+}
+
+.journey-info h3 {
+    font-size: 17px;
+    font-weight: 500;
+    margin: 3px 0 8px;
+}
+
+.journey-info>span {
+    color: #ff6633;
+    font-size: 11px;
+}
+
+.journey-info ul {
+    padding: 0;
+    margin-top: 18px;
+    list-style: none;
+}
+
+.journey-info li {
+    color: #888;
+    font-size: 10px;
+    margin-bottom: 10px;
+}
+
+.journey-info li::before {
+    content: "↗";
+    color: #ff6633;
+    margin-right: 12px;
+}
